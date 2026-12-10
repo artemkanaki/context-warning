@@ -6,6 +6,8 @@ A Claude Code mod that warns you when your context gets large, before answer qua
 - **One-time notification** each time context crosses a threshold. It fires again only after context drops back below that threshold.
 - Never blocks anything.
 
+![](./docs/screenshots/demo.png)
+
 ## Install
 
 ```sh
