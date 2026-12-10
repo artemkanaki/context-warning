@@ -1,0 +1,6 @@
+{
+  "name": "context-warning",
+  "version": "0.1.0",
+  "description": "Warns at 150k and 250k context tokens that answers may degrade, nudging you to /compact or start a new chat.",
+  "types": "./types/index.d.ts"
+}
