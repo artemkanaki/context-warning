@@ -13,7 +13,9 @@ git clone https://github.com/artemkanaki/context-warning
 cp -R context-warning ~/.claude/skills/context-warning
 ```
 
-Restart Claude Code. To try it for a single session instead:
+Restart Claude Code.
+
+To try it for a single session instead:
 
 ```sh
 claude --plugin-dir ./context-warning
