@@ -12,10 +12,11 @@ A Claude Code mod that warns you when your context gets large, before answer qua
 
 ```sh
 git clone https://github.com/artemkanaki/context-warning
-cp -R context-warning ~/.claude/skills/context-warning
+cd context-warning
+./install.sh
 ```
 
-Restart Claude Code.
+This copies only the files the mod needs into `~/.claude/skills/context-warning`. Restart Claude Code.
 
 To try it for a single session instead:
 
@@ -25,7 +26,11 @@ claude --plugin-dir ./context-warning
 
 ## Configure
 
-Change `WARNING_TOKENS` and `ERROR_TOKENS` at the top of [`hooks/register.tsx`](hooks/register.tsx), then restart Claude Code.
+Pass your own thresholds to the installer, then restart Claude Code:
+
+```sh
+./install.sh --warning 100000 --error 200000
+```
 
 ## Develop
 
